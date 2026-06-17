@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 工具省钱雷达</title>
+    <link rel="stylesheet" href="./styles.css?v=22" />
+    <script defer src="./app.js?v=22"></script>
+  </head>
+  <body>
+    <header class="store-nav">
+      <a class="store-brand" href="#top" aria-label="AI 工具省钱雷达首页">
+        <span>AI</span>
+        <strong>工具省钱雷达</strong>
+      </a>
+      <nav aria-label="主要导航">
+        <a href="#hot">热点</a>
+        <a href="#models">模型</a>
+        <a href="#library">工具库</a>
+        <a href="#compare">对比</a>
+        <a href="#content">内容</a>
+        <a href="#playbooks">工作流</a>
+        <a href="#builds">我的软件</a>
+      </nav>
+      <a class="store-pill" href="#newsletter">订阅</a>
+    </header>
+
+    <main id="top">
+      <section class="store-hero" id="hot">
+        <div class="confetti" aria-hidden="true">
+          <i class="shape shape-1"></i>
+          <i class="shape shape-2"></i>
+          <i class="shape shape-3"></i>
+          <i class="shape shape-4"></i>
+          <i class="shape shape-5"></i>
+          <i class="shape shape-6"></i>
+          <i class="shape squiggle shape-7"></i>
+          <i class="shape dot shape-8"></i>
+        </div>
+
+        <div class="store-heading">
+          <h1><span>AI 工具精选好礼。</span> 省钱方案满满。</h1>
+          <p>OpenClaw、Hermes、生图工具、代码 Agent 和免费额度，一起放进一个可点击的工具货架。</p>
+        </div>
+
+        <div class="shelf" aria-label="精选工具横向列表">
+          <a class="showcase-card wide" href="https://openclaw.ai/" target="_blank" rel="noreferrer">
+            <div class="card-copy">
+              <span>本周主推</span>
+              <h2>让主 Agent 少花钱，多干活。</h2>
+              <p>OpenClaw + MiniMax 做日常任务，Codex 留给复杂任务。</p>
+            </div>
+            <div class="asset-stage openclaw-stage" aria-hidden="true">
+              <img class="asset-logo openclaw-logo" src="./assets/openclaw.svg" alt="" />
+              <div class="partner-strip">
+                <img src="./assets/minimax.svg" alt="" />
+                <img src="./assets/openai-logo.svg" alt="" />
+              </div>
+            </div>
+          </a>
+
+          <a class="showcase-card" href="https://hermes-agent.ai/" target="_blank" rel="noreferrer">
+            <div class="card-copy">
+              <span>自动化入口</span>
+              <h2>Hermes 把消息变成工作流。</h2>
+              <p>消息、技能、日志、Fallback，串成一条线。</p>
+            </div>
+            <div class="asset-stage hermes-stage" aria-hidden="true">
+              <img class="hermes-banner" src="./assets/hermes-banner.png" alt="" />
+              <img class="asset-logo hermes-logo" src="./assets/hermes-logo.png" alt="" />
+            </div>
+          </a>
+
+          <a class="showcase-card" href="https://openai.com/" target="_blank" rel="noreferrer">
+            <div class="card-copy">
+              <span>强模型兜底</span>
+              <h2>Codex 只处理值得它处理的事。</h2>
+              <p>复杂代码、审查、关键推理，不浪费在低价值任务。</p>
+            </div>
+            <div class="asset-stage openai-stage" aria-hidden="true">
+              <img class="openai-wordmark" src="./assets/openai-logo.svg" alt="" />
+            </div>
+          </a>
+
+          <a class="showcase-card" id="image-tools" href="https://www.figma.com/" target="_blank" rel="noreferrer">
+            <div class="card-copy">
+              <span>生图组合</span>
+              <h2>别追一个工具，维护一组额度。</h2>
+              <p>出图质量、排队、水印、商用限制都要看。</p>
+            </div>
+            <div class="asset-stage figma-stage" aria-hidden="true">
+              <img class="figma-logo" src="./assets/figma.svg" alt="" />
+              <div class="palette-art">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="hot-board" aria-label="热点速递">
+          <a class="hot-card" href="#compare">
+            <span>模型成本</span>
+            <strong>热门模型的价格、上下文和免费入口变化很快，先看对比再决定主力模型。</strong>
+          </a>
+          <a class="hot-card" href="#library">
+            <span>官网直达</span>
+            <strong>工具库卡片已改成点击即跳官网，减少“看详情再跳转”的多余路径。</strong>
+          </a>
+          <a class="hot-card" href="#library">
+            <span>生图补全</span>
+            <strong>新增 Midjourney、Ideogram、Leonardo、Krea、Firefly、Canva、Freepik 等生图入口。</strong>
+          </a>
+          <a class="hot-card" href="#playbooks">
+            <span>实战教程</span>
+            <strong>OpenClaw、Hermes、Codex 和生图工具轮换，整理成可展开的工作流。</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="store-section model-section" id="models">
+        <div class="section-doodles" aria-hidden="true">
+          <i class="shape dot model-dot-one"></i>
+          <i class="shape ring model-ring-one"></i>
+          <i class="shape squiggle model-squiggle-one"></i>
+        </div>
+        <div class="store-heading small">
+          <h2><span>热门大模型。</span> 直接跳到官网。</h2>
+        </div>
+
+        <div class="model-shelf" aria-label="热门大模型横向列表">
+          <a class="model-card openai-model" href="https://chatgpt.com/" target="_blank" rel="noreferrer">
+            <img src="./assets/openai-logo.svg" alt="" />
+            <span>OpenAI</span>
+            <h3>GPT / ChatGPT</h3>
+            <p>通用能力、代码和多模态入口。</p>
+          </a>
+          <a class="model-card claude-model" href="https://claude.ai/" target="_blank" rel="noreferrer">
+            <img src="./assets/anthropic.svg" alt="" />
+            <span>Anthropic</span>
+            <h3>Claude</h3>
+            <p>长文档、写作、代码协作。</p>
+          </a>
+          <a class="model-card gemini-model" href="https://gemini.google.com/" target="_blank" rel="noreferrer">
+            <img src="./assets/googlegemini.svg" alt="" />
+            <span>Google</span>
+            <h3>Gemini</h3>
+            <p>搜索生态、多模态和移动端。</p>
+          </a>
+          <a class="model-card deepseek-model" href="https://chat.deepseek.com/" target="_blank" rel="noreferrer">
+            <img src="./assets/deepseek.svg" alt="" />
+            <span>DeepSeek</span>
+            <h3>DeepSeek</h3>
+            <p>推理、代码、开源生态热度高。</p>
+          </a>
+          <a class="model-card qwen-model" href="https://chat.qwen.ai/" target="_blank" rel="noreferrer">
+            <img src="./assets/qwen.svg" alt="" />
+            <span>Alibaba</span>
+            <h3>Qwen</h3>
+            <p>中文、开源模型和工具调用。</p>
+          </a>
+          <a class="model-card kimi-model" href="https://kimi.moonshot.cn/" target="_blank" rel="noreferrer">
+            <div class="model-wordmark">Kimi</div>
+            <span>Moonshot AI</span>
+            <h3>Kimi</h3>
+            <p>长上下文、研究和中文场景。</p>
+          </a>
+          <a class="model-card minimax-model" href="https://www.minimaxi.com/" target="_blank" rel="noreferrer">
+            <img src="./assets/minimax.svg" alt="" />
+            <span>MiniMax</span>
+            <h3>MiniMax</h3>
+            <p>低成本 Agent、语音和视频生态。</p>
+          </a>
+          <a class="model-card grok-model" href="https://grok.com/" target="_blank" rel="noreferrer">
+            <img src="./assets/x.svg" alt="" />
+            <span>xAI</span>
+            <h3>Grok</h3>
+            <p>X 生态、实时热点和对话入口。</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="store-section compare-section" id="compare">
+        <div class="store-heading small">
+          <h2><span>模型成本雷达。</span> 先看额度、价格和上下文。</h2>
+          <p>当前为 2026-05-07 快照。模型价格变化很快，点击来源或官网前请再次核对。</p>
+        </div>
+
+        <div class="compare-table" role="table" aria-label="热门大模型价格、免费额度和上下文对比">
+          <div class="compare-row compare-head" role="row">
+            <span role="columnheader">模型</span>
+            <span role="columnheader">免费入口</span>
+            <span role="columnheader">API 价格快照</span>
+            <span role="columnheader">上下文</span>
+            <span role="columnheader">适合用途</span>
+          </div>
+          <a class="compare-row" href="https://openai.com/api/pricing/" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><img src="./assets/openai-logo.svg" alt="" />GPT / ChatGPT</span>
+            <span role="cell">ChatGPT 免费档，额度动态</span>
+            <span role="cell">按模型计费，详见 OpenAI Pricing</span>
+            <span role="cell">GPT-5.1：400K</span>
+            <span role="cell">复杂代码、Agent 兜底</span>
+          </a>
+          <a class="compare-row" href="https://docs.anthropic.com/en/docs/about-claude/pricing" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><img src="./assets/anthropic.svg" alt="" />Claude</span>
+            <span role="cell">Claude 免费档，消息额度动态</span>
+            <span role="cell">Sonnet 常见档：$3 / $15 per MTok</span>
+            <span role="cell">200K 标准，长上下文可到 1M</span>
+            <span role="cell">长文档、代码审查</span>
+          </a>
+          <a class="compare-row" href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><img src="./assets/googlegemini.svg" alt="" />Gemini</span>
+            <span role="cell">Google AI Studio 可免费试用</span>
+            <span role="cell">2.5 Pro：$1.25 / $10 per MTok 起</span>
+            <span role="cell">1M 级长上下文，依模型</span>
+            <span role="cell">多模态、搜索生态</span>
+          </a>
+          <a class="compare-row" href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><img src="./assets/deepseek.svg" alt="" />DeepSeek</span>
+            <span role="cell">官网聊天入口可用</span>
+            <span role="cell">V4 Flash：$0.14 miss / $0.28 out</span>
+            <span role="cell">1M</span>
+            <span role="cell">低成本推理、代码</span>
+          </a>
+          <a class="compare-row" href="https://www.alibabacloud.com/help/en/model-studio/billing/" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><img src="./assets/qwen.svg" alt="" />Qwen</span>
+            <span role="cell">Model Studio 部分模型 1M 免费额度</span>
+            <span role="cell">Qwen3.5 Flash：$0.10 / $0.40</span>
+            <span role="cell">最高到 1M，依模型</span>
+            <span role="cell">中文、开源、工具调用</span>
+          </a>
+          <a class="compare-row" href="https://platform.moonshot.ai/" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><span class="compare-wordmark">Kimi</span>Kimi</span>
+            <span role="cell">Kimi 网页端可试用</span>
+            <span role="cell">K2.6：$0.95 in / $4.00 out</span>
+            <span role="cell">长上下文，依模型页</span>
+            <span role="cell">研究、长文、中文</span>
+          </a>
+          <a class="compare-row" href="https://www.minimax.io/pricing" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><img src="./assets/minimax.svg" alt="" />MiniMax</span>
+            <span role="cell">注册可领免费额度</span>
+            <span role="cell">Coding Plan：¥29/月起</span>
+            <span role="cell">依 M2.x 模型</span>
+            <span role="cell">日常 Agent、音视频</span>
+          </a>
+          <a class="compare-row" href="https://docs.x.ai/developers/models" target="_blank" rel="noreferrer" role="row">
+            <span role="cell"><img src="./assets/x.svg" alt="" />Grok</span>
+            <span role="cell">Grok.com / X 入口，额度动态</span>
+            <span role="cell">按 xAI 模型页实时计费</span>
+            <span role="cell">模型差异大，需查详情页</span>
+            <span role="cell">实时热点、X 生态</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="store-section library-section" id="library">
+        <div class="store-heading small">
+          <h2><span>工具库。</span> 按成本、用途和可用性筛选。</h2>
+          <p>每张卡片点击直接访问官网；免费额度、适用场景、亲测状态和商业关系保留在工具数据里，后续可接详情页和后台。</p>
+        </div>
+
+        <div class="filter-bar" aria-label="工具筛选">
+          <label class="search-box">
+            <span>搜索工具</span>
+            <input id="tool-search" type="search" placeholder="搜索 OpenClaw、Codex、生图..." />
+          </label>
+          <button class="active" type="button" data-filter="all">全部</button>
+          <button type="button" data-filter="free">有免费额度</button>
+          <button type="button" data-filter="code">代码 Agent</button>
+          <button type="button" data-filter="image">生图</button>
+          <button type="button" data-filter="local">本地工作流</button>
+          <button type="button" data-filter="china">国内友好</button>
+        </div>
+
+        <div class="library-grid" id="tool-library" aria-live="polite"></div>
+      </section>
+
+      <section class="store-section trust-section" id="details">
+        <div class="store-heading small">
+          <h2><span>收录标准。</span> 少一点重复，多一点可信。</h2>
+          <p>首页不再重复堆工具信息，把可信度规则提前说清楚；具体工具的来源和价格快照放到详情页承载。</p>
+        </div>
+        <div class="principle-grid">
+          <article class="principle-card">
+            <span>来源</span>
+            <h3>优先使用官网、文档和公开价格页。</h3>
+            <p>对容易变化的价格、免费额度和上下文长度保留更新时间，避免把旧信息包装成最新结论。</p>
+          </article>
+          <article class="principle-card">
+            <span>体验</span>
+            <h3>区分“推荐原因”和“亲测状态”。</h3>
+            <p>工具能不能本地跑、国内是否稳定、是否适合 Agent 工作流，都单独标注，不混在营销文案里。</p>
+          </article>
+          <article class="principle-card">
+            <span>商业</span>
+            <h3>推广关系和广告位置明确披露。</h3>
+            <p>未来接联盟分成或 AdSense 时，把广告、赞助、自然推荐分清楚，减少用户的不信任感。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="store-section content-section" id="content">
+        <div class="store-heading small">
+          <h2><span>内容栏目。</span> 用原创内容吃搜索流量。</h2>
+        </div>
+
+        <div class="content-grid">
+          <a class="content-card" href="#newsletter">
+            <span>每周栏目</span>
+            <h3>本周免费额度变化</h3>
+            <p>记录哪些工具收紧额度、哪些新增免费试用、哪些适合替代。</p>
+          </a>
+          <a class="content-card" href="./articles/model-price-compare.html">
+            <span>SEO 专题</span>
+            <h3>AI 编程工具价格对比</h3>
+            <p>把模型价格、上下文、适用场景和 OpenClaw 路由建议放在一起。</p>
+          </a>
+          <a class="content-card" href="./articles/openclaw-hermes-codex-routing.html">
+            <span>实战教程</span>
+            <h3>OpenClaw / Hermes 省钱工作流</h3>
+            <p>用可复制命令、检查清单和真实排障案例形成长期资产。</p>
+          </a>
+          <a class="content-card" href="./articles/image-ai-free-quota.html">
+            <span>创作者流量</span>
+            <h3>生图工具真实出图对比</h3>
+            <p>对比免费额度、水印、排队、商用授权和实际成片质量。</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="store-section" id="playbooks">
+        <div class="store-heading small">
+          <h2><span>实战工作流。</span> 比导航站更有用。</h2>
+          <p>默认收起，点击标题展开。每个工作流都按“什么时候用、怎么配、怎么验证”的结构写，后续可直接拆成 SEO 教程页。</p>
+        </div>
+
+        <div class="workflow-list" aria-label="可展开实战工作流">
+          <details class="workflow-item">
+            <summary>
+              <span>OpenClaw</span>
+              <h3>日常任务走低成本模型</h3>
+              <p>普通自动化交给 MiniMax，复杂代码和关键推理再切 Codex。</p>
+            </summary>
+            <div class="workflow-panel">
+              <div class="workflow-panel-inner">
+                <ol>
+                <li>先确认主 Agent 的默认模型，而不是只看 fallback。</li>
+                <li>清理 session 里的 providerOverride / modelOverride，避免旧会话继续锁定高价模型。</li>
+                <li>跑一次真实任务，确认输出来自低成本模型。</li>
+              </ol>
+              <button type="button" data-copy-target="openclaw-copy">复制命令</button>
+              <pre id="openclaw-copy"><code>openclaw models set minimax-portal/MiniMax-M2.7
+openclaw config validate
+openclaw sessions --active 240 --json
+
+# 检查 providerOverride / modelOverride 是否还把主 Agent 锁在 Codex</code></pre>
+            </div>
+            </div>
+          </details>
+
+          <details class="workflow-item">
+            <summary>
+              <span>Hermes</span>
+              <h3>消息入口先做低风险健康检查</h3>
+              <p>先确认服务、配置和日志，再把图片/OCR/技能工作流串起来。</p>
+            </summary>
+            <div class="workflow-panel">
+              <div class="workflow-panel-inner">
+                <ol>
+                <li>先看网关是否活着，再看消息是否进日志。</li>
+                <li>图片类问题单独检查下载、缓存、类型识别和 OCR fallback。</li>
+                <li>修复后用一条真实消息路径做 smoke test。</li>
+              </ol>
+              <button type="button" data-copy-target="hermes-copy">复制命令</button>
+              <pre id="hermes-copy"><code>hermes version
+hermes doctor
+launchctl print gui/$UID/ai.hermes.gateway
+
+# 失败时先看日志，再判断是 provider、下载、OCR 还是技能路由问题</code></pre>
+            </div>
+            </div>
+          </details>
+
+          <details class="workflow-item">
+            <summary>
+              <span>Codex</span>
+              <h3>只做高价值兜底模型</h3>
+              <p>代码审查、复杂修复、长链路任务使用 Codex；日常整理不要默认走它。</p>
+            </summary>
+            <div class="workflow-panel">
+              <div class="workflow-panel-inner">
+                <ol>
+                <li>把 Codex 定位成复杂任务专家，而不是所有 Agent 的默认入口。</li>
+                <li>只有代码修改、审查、复杂推理、长链路验证才升级到 Codex。</li>
+                <li>工作结束后记录触发条件，沉淀成路由规则。</li>
+              </ol>
+              <button type="button" data-copy-target="codex-copy">复制策略</button>
+              <pre id="codex-copy"><code># 路由策略
+ordinary_task_model = "MiniMax-M2.7"
+complex_code_model = "Codex / GPT"
+
+# 原则：fallback 是故障恢复，不是日常工作负载路由</code></pre>
+            </div>
+            </div>
+          </details>
+
+          <details class="workflow-item">
+            <summary>
+              <span>Image AI</span>
+              <h3>生图工具按任务轮换，不追单一神器</h3>
+              <p>文字海报、写实概念、设计模板、素材图库，分别走不同工具。</p>
+            </summary>
+            <div class="workflow-panel">
+              <div class="workflow-panel-inner">
+                <ol>
+                <li>文字海报先试 Ideogram，风格概念图先试 Midjourney。</li>
+                <li>产品图和角色资产用 Leonardo / Krea 做多轮迭代。</li>
+                <li>社媒图和模板交给 Canva / Firefly / Freepik 补齐落地物料。</li>
+              </ol>
+              <button type="button" data-copy-target="image-copy">复制清单</button>
+              <pre id="image-copy"><code>文字海报：Ideogram
+高审美概念：Midjourney
+产品/角色资产：Leonardo AI
+实时风格探索：Krea
+模板和营销素材：Canva / Firefly / Freepik</code></pre>
+            </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="store-section" id="builds">
+        <div class="store-heading small">
+          <h2><span>我的软件。</span> 自然出现在工具流里。</h2>
+        </div>
+
+        <div class="grid-cards build-grid">
+          <a class="mini-card build-card" href="#newsletter">
+            <span class="mini-badge">macOS</span>
+            <h3>OpenMenubar</h3>
+            <p>把网页和 AI 工具收进菜单栏。</p>
+            <strong>了解更新</strong>
+          </a>
+          <a class="mini-card build-card dark" href="#newsletter">
+            <span class="mini-badge">Developer</span>
+            <h3>Codex Switcher</h3>
+            <p>账号、代理、技能和状态管理。</p>
+            <strong>了解更新</strong>
+          </a>
+          <a class="mini-card build-card blue" href="#newsletter">
+            <span class="mini-badge">Template</span>
+            <h3>Agent Workflow Kit</h3>
+            <p>把配置模板和排障经验产品化。</p>
+            <strong>了解更新</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="newsletter-panel" id="newsletter">
+        <h2>每周一封，省掉一次踩坑。</h2>
+        <p>工具额度变化、Agent 配置、值得试的软件和你的产品更新。</p>
+        <form>
+          <label for="email">邮箱</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" />
+          <button type="submit">订阅</button>
+        </form>
+      </section>
+
+      <section class="monetize-section" id="monetize">
+        <div class="monetize-card">
+          <span>收益路径</span>
+          <h2>先做可信内容，再放广告。</h2>
+          <p>优先接 Affiliate、赞助位和你的软件转化；AdSense 作为流量稳定后的补充收入。</p>
+          <div class="monetize-actions">
+            <a href="./disclosure.html">推广披露</a>
+            <a href="./contact.html">提交工具 / 赞助合作</a>
+          </div>
+        </div>
+        <div class="ad-preview" aria-label="广告位预览">
+          <span>AdSense Slot</span>
+          <strong>模型对比表下方广告位</strong>
+          <p>正式上线后放 Google Auto ads 或手动 display ad。当前只是占位，不加载广告脚本。</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <strong>AI 工具省钱雷达</strong>
+      <nav aria-label="页脚导航">
+        <a href="./about.html">关于</a>
+        <a href="./contact.html">联系 / 投稿</a>
+        <a href="./privacy.html">隐私政策</a>
+        <a href="./terms.html">使用条款</a>
+        <a href="./disclosure.html">推广披露</a>
+      </nav>
+    </footer>
+  </body>
+</html>

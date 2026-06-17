@@ -1,0 +1,287 @@
+[
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "category": "Code Agent",
+    "summary": "本地 Agent 编排、模型路由和自动化任务控制。",
+    "free": "开源/本地使用，模型费用取决于所接 provider。",
+    "bestFor": "把日常任务路由到低成本模型，把复杂任务交给 Codex。",
+    "tags": [
+      "code",
+      "local",
+      "free"
+    ],
+    "url": "https://openclaw.ai/",
+    "officialUrl": "https://openclaw.ai/",
+    "icon": "./assets/openclaw.svg",
+    "source": "OpenClaw 官方站",
+    "updated": "2026-05-07",
+    "tested": "已本机实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "hermes",
+    "name": "Hermes",
+    "category": "Workflow",
+    "summary": "消息入口、技能工作流、日志和本地自动化体系。",
+    "free": "开源/自托管，外部模型和服务另计。",
+    "bestFor": "把企业微信、Telegram、邮件等入口变成 Agent 工作流。",
+    "tags": [
+      "local",
+      "free"
+    ],
+    "url": "https://hermes-agent.ai/",
+    "officialUrl": "https://hermes-agent.ai/",
+    "icon": "./assets/hermes-logo.png",
+    "source": "本地 Hermes 仓库素材",
+    "updated": "2026-05-07",
+    "tested": "已本机实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "codex",
+    "name": "OpenAI / Codex",
+    "category": "Code Agent",
+    "summary": "复杂代码、推理和高价值 Agent 任务的强模型入口。",
+    "free": "ChatGPT 有免费入口；API 独立计费。",
+    "bestFor": "代码审查、复杂修复、长链路任务兜底。",
+    "tags": [
+      "code"
+    ],
+    "url": "https://openai.com/",
+    "officialUrl": "https://openai.com/",
+    "icon": "./assets/openai-logo.svg",
+    "source": "OpenAI 官方站与公开 SVG",
+    "updated": "2026-05-07",
+    "tested": "部分工作流已实测",
+    "commercial": "可接 affiliate/赞助披露"
+  },
+  {
+    "id": "figma",
+    "name": "Figma / Image AI",
+    "category": "Design",
+    "summary": "设计协作、素材整理和 AI 生图结果复盘。",
+    "free": "有免费档，AI/团队能力依套餐变化。",
+    "bestFor": "把生图素材、设计版本和团队反馈放进同一个协作流。",
+    "tags": [
+      "image",
+      "free"
+    ],
+    "url": "https://www.figma.com/",
+    "officialUrl": "https://www.figma.com/",
+    "icon": "./assets/figma.svg",
+    "source": "Figma 官方站与公开图标",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "可接 affiliate/赞助披露"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "Developer",
+    "summary": "开源工具库、社区投稿、版本历史和自动更新。",
+    "free": "个人和开源项目有可用免费档。",
+    "bestFor": "把工具数据库开源，吸收投稿并沉淀 SEO。",
+    "tags": [
+      "code",
+      "free"
+    ],
+    "url": "https://github.com/",
+    "officialUrl": "https://github.com/",
+    "icon": "./assets/github.svg",
+    "source": "GitHub 官方站与公开图标",
+    "updated": "2026-05-07",
+    "tested": "常规使用",
+    "commercial": "无推广"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel / Cloudflare",
+    "category": "Deploy",
+    "summary": "低成本部署静态站、边缘函数和工具详情页。",
+    "free": "均有免费/低成本入口，商用限制需看套餐。",
+    "bestFor": "快速上线内容站、工具库和营销页。",
+    "tags": [
+      "free"
+    ],
+    "url": "https://vercel.com/",
+    "officialUrl": "https://vercel.com/",
+    "icon": "./assets/vercel.svg",
+    "source": "Vercel / Cloudflare 官方价格页",
+    "updated": "2026-05-07",
+    "tested": "待部署验证",
+    "commercial": "可接 affiliate/赞助披露"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "category": "Model",
+    "summary": "热门低成本推理和代码模型入口。",
+    "free": "官网聊天入口可用；API 按量计费。",
+    "bestFor": "低成本代码、推理和中文场景对比。",
+    "tags": [
+      "code",
+      "free",
+      "china"
+    ],
+    "url": "https://chat.deepseek.com/",
+    "officialUrl": "https://chat.deepseek.com/",
+    "icon": "./assets/deepseek.svg",
+    "source": "DeepSeek 官方 API 文档",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "qwen",
+    "name": "Qwen",
+    "category": "Model",
+    "summary": "阿里通义模型生态，适合中文、开源和工具调用。",
+    "free": "Model Studio 部分模型有免费额度。",
+    "bestFor": "国内开发者、中文内容和开源模型专题。",
+    "tags": [
+      "code",
+      "free",
+      "china"
+    ],
+    "url": "https://chat.qwen.ai/",
+    "officialUrl": "https://chat.qwen.ai/",
+    "icon": "./assets/qwen.svg",
+    "source": "Alibaba Cloud Model Studio",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "Image",
+    "summary": "高质量视觉风格探索和商业级概念图生成。",
+    "free": "官网入口可用；生成额度和订阅政策以官网为准。",
+    "bestFor": "品牌视觉、概念图、海报氛围和高审美参考。",
+    "tags": [
+      "image"
+    ],
+    "url": "https://www.midjourney.com/",
+    "officialUrl": "https://www.midjourney.com/",
+    "icon": "./assets/midjourney.ico",
+    "source": "Midjourney 官方站",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "category": "Image",
+    "summary": "擅长带文字的海报、Logo 草案和社媒视觉。",
+    "free": "有免费入口，额度动态以官网为准。",
+    "bestFor": "需要图片里有清晰文字、标题和排版感的创作。",
+    "tags": [
+      "image",
+      "free"
+    ],
+    "url": "https://ideogram.ai/",
+    "officialUrl": "https://ideogram.ai/",
+    "icon": "./assets/ideogram.ico",
+    "source": "Ideogram 官方站",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "leonardo",
+    "name": "Leonardo AI",
+    "category": "Image",
+    "summary": "游戏资产、产品图、角色和风格化视觉生成平台。",
+    "free": "有免费入口，额度和商用限制以官网为准。",
+    "bestFor": "需要批量试图、资产风格统一和创作工作台的用户。",
+    "tags": [
+      "image",
+      "free"
+    ],
+    "url": "https://leonardo.ai/",
+    "officialUrl": "https://leonardo.ai/",
+    "icon": "./assets/leonardo.ico",
+    "source": "Leonardo AI 官方站",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "krea",
+    "name": "Krea",
+    "category": "Image",
+    "summary": "实时生图、增强、风格参考和创意探索工具。",
+    "free": "有免费入口，具体额度以官网为准。",
+    "bestFor": "快速迭代视觉方向、实时调整提示词和参考图。",
+    "tags": [
+      "image",
+      "free"
+    ],
+    "url": "https://www.krea.ai/",
+    "officialUrl": "https://www.krea.ai/",
+    "icon": "./assets/krea.ico",
+    "source": "Krea 官方站",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "firefly",
+    "name": "Adobe Firefly",
+    "category": "Image",
+    "summary": "Adobe 生态里的生成式图片、填充和设计素材工具。",
+    "free": "Adobe 账号可试用，生成点数和套餐以官网为准。",
+    "bestFor": "已经使用 Photoshop、Illustrator 或 Adobe Express 的创作者。",
+    "tags": [
+      "image",
+      "free"
+    ],
+    "url": "https://firefly.adobe.com/",
+    "officialUrl": "https://firefly.adobe.com/",
+    "icon": "./assets/firefly.ico",
+    "source": "Adobe Firefly 官方站",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "canva",
+    "name": "Canva AI Image",
+    "category": "Image",
+    "summary": "面向非设计师的图片生成、模板排版和社媒素材制作。",
+    "free": "Canva 有免费档，AI 功能额度随套餐变化。",
+    "bestFor": "快速做封面、社媒图、PPT 插图和轻量营销素材。",
+    "tags": [
+      "image",
+      "free"
+    ],
+    "url": "https://www.canva.com/ai-image-generator/",
+    "officialUrl": "https://www.canva.com/ai-image-generator/",
+    "icon": "./assets/canva.ico",
+    "source": "Canva 官方站",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  },
+  {
+    "id": "freepik",
+    "name": "Freepik AI",
+    "category": "Image",
+    "summary": "图库、AI 生图、矢量和营销素材的一体化入口。",
+    "free": "有免费入口，下载和生成额度以官网为准。",
+    "bestFor": "图库素材和 AI 生成图混合使用的内容团队。",
+    "tags": [
+      "image",
+      "free"
+    ],
+    "url": "https://www.freepik.com/ai/image-generator",
+    "officialUrl": "https://www.freepik.com/ai/image-generator",
+    "icon": "./assets/freepik.svg",
+    "source": "Freepik 官方站",
+    "updated": "2026-05-07",
+    "tested": "待系统实测",
+    "commercial": "无推广"
+  }
+]
