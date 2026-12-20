@@ -140,8 +140,7 @@ input {
 }
 
 .store-section,
-.newsletter-panel,
-.monetize-section,
+.feedback-panel,
 .site-footer {
   content-visibility: auto;
   contain-intrinsic-size: auto 760px;
@@ -1360,7 +1359,7 @@ input {
   color: rgba(255, 255, 255, 0.82);
 }
 
-.newsletter-panel {
+.feedback-panel {
   background: #fff;
   border-radius: 36px;
   box-shadow: var(--shadow);
@@ -1370,14 +1369,14 @@ input {
   text-align: center;
 }
 
-.newsletter-panel h2 {
+.feedback-panel h2 {
   font-size: 48px;
   letter-spacing: 0;
   line-height: 1.06;
   margin: 0;
 }
 
-.newsletter-panel p {
+.feedback-panel p {
   color: var(--muted);
   font-size: 21px;
   font-weight: 600;
@@ -1386,110 +1385,26 @@ input {
   max-width: 620px;
 }
 
-.newsletter-panel form {
-  align-items: center;
+.feedback-links {
   display: flex;
-  gap: 12px;
-  justify-content: center;
-  margin-top: 28px;
-}
-
-.newsletter-panel label {
-  clip: rect(0 0 0 0);
-  clip-path: inset(50%);
-  height: 1px;
-  overflow: hidden;
-  position: absolute;
-  white-space: nowrap;
-  width: 1px;
-}
-
-.newsletter-panel input {
-  background: var(--page);
-  border: 0;
-  border-radius: 999px;
-  min-height: 48px;
-  min-width: 320px;
-  padding: 0 20px;
-}
-
-.newsletter-panel button {
-  background: var(--blue);
-  border: 0;
-  border-radius: 999px;
-  color: #fff;
-  cursor: pointer;
-  font-weight: 600;
-  min-height: 48px;
-  padding: 0 24px;
-}
-
-.monetize-section {
-  display: grid;
-  gap: 24px;
-  grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.65fr);
-  margin: 0 auto 72px;
-  max-width: 1512px;
-  padding: 0 48px;
-}
-
-.monetize-card,
-.ad-preview {
-  background: #fff;
-  border-radius: 32px;
-  box-shadow: var(--shadow);
-  padding: 36px;
-}
-
-.monetize-card span,
-.ad-preview span {
-  color: var(--orange);
-  display: block;
-  font-size: 14px;
-  font-weight: 800;
-  margin-bottom: 12px;
-}
-
-.monetize-card h2 {
-  font-size: 38px;
-  line-height: 1.08;
-  margin: 0 0 12px;
-}
-
-.monetize-card p,
-.ad-preview p {
-  color: var(--muted);
-  font-size: 17px;
-  font-weight: 650;
-  line-height: 1.36;
-  margin: 0;
-}
-
-.monetize-actions {
-  display: flex;
+  flex-wrap: wrap;
   gap: 12px;
   margin-top: 24px;
+  justify-content: center;
 }
 
-.monetize-actions a {
-  background: var(--text);
+.feedback-links a {
+  padding: 12px 18px;
   border-radius: 999px;
-  color: #fff;
-  font-size: 14px;
-  font-weight: 800;
-  padding: 12px 16px;
+  background: var(--text);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
 }
 
-.ad-preview {
-  border: 2px dashed rgba(0, 0, 0, 0.12);
-  min-height: 220px;
-}
-
-.ad-preview strong {
-  display: block;
-  font-size: 22px;
-  line-height: 1.18;
-  margin-bottom: 12px;
+.feedback-links a + a {
+  color: var(--text);
+  background: var(--page);
 }
 
 .site-footer {
@@ -1603,11 +1518,6 @@ input:focus {
   .filter-bar {
     margin-left: 24px;
     margin-right: 24px;
-  }
-
-  .monetize-section {
-    grid-template-columns: 1fr;
-    padding: 0 24px;
   }
 
   .site-footer {
@@ -1747,24 +1657,15 @@ input:focus {
     grid-template-columns: 1fr;
   }
 
-  .newsletter-panel {
+  .feedback-panel {
     border-radius: 28px;
     margin-left: 24px;
     margin-right: 24px;
     padding: 36px 24px;
   }
 
-  .newsletter-panel h2 {
+  .feedback-panel h2 {
     font-size: 34px;
-  }
-
-  .newsletter-panel form {
-    flex-direction: column;
-  }
-
-  .newsletter-panel input {
-    min-width: 0;
-    width: 100%;
   }
 
   .library-grid,
@@ -1778,8 +1679,36 @@ input:focus {
     grid-template-columns: 1fr;
   }
 
-  .monetize-actions {
+  .legal-page {
+    margin: 20px 16px;
+    padding: 28px 22px;
+  }
+
+  .legal-page h1 {
+    font-size: 30px;
+  }
+
+  .feedback-links {
     align-items: stretch;
     flex-direction: column;
   }
+}
+
+/* Let long product names wrap inside the narrowest columns. */
+@media (max-width: 760px) {
+  .hot-board, .grid-cards, .library-grid, .content-grid, .principle-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hot-card, .library-card, .content-card, .feedback-panel, .workflow-item, .legal-page {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .feedback-panel p { font-size: 18px; line-height: 1.55 }
+  .showcase-card, .showcase-card.wide, .compact-shelf .showcase-card {
+    flex-basis: min(318px, calc(100vw - 48px));
+    min-width: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
 }

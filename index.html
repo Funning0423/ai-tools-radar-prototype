@@ -3,8 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI 工具省钱雷达</title>
-    <link rel="stylesheet" href="./styles.css?v=22" />
+    <title>AI 工具省钱雷达 · FunnyAI</title>
+    <meta name="description" content="按任务和预算筛选 AI 工具，查看模型价格快照、官方定价入口与可复用的工作流示例。" />
+    <link rel="stylesheet" href="./styles.css?v=24" />
     <script defer src="./app.js?v=22"></script>
   </head>
   <body>
@@ -14,15 +15,15 @@
         <strong>工具省钱雷达</strong>
       </a>
       <nav aria-label="主要导航">
-        <a href="#hot">热点</a>
+        <a href="#hot">精选</a>
         <a href="#models">模型</a>
         <a href="#library">工具库</a>
         <a href="#compare">对比</a>
-        <a href="#content">内容</a>
+        <a href="#content">指南</a>
         <a href="#playbooks">工作流</a>
-        <a href="#builds">我的软件</a>
+        <a href="#builds">我的作品</a>
       </nav>
-      <a class="store-pill" href="#newsletter">订阅</a>
+      <a class="store-pill" href="./contact.html">反馈</a>
     </header>
 
     <main id="top">
@@ -39,14 +40,14 @@
         </div>
 
         <div class="store-heading">
-          <h1><span>AI 工具精选好礼。</span> 省钱方案满满。</h1>
-          <p>OpenClaw、Hermes、生图工具、代码 Agent 和免费额度，一起放进一个可点击的工具货架。</p>
+          <h1><span>选 AI 工具，</span> 先看用途和成本。</h1>
+          <p>从日常自动化到代码审查、海报设计，按任务筛选工具，再到官网核对用量和费用。</p>
         </div>
 
         <div class="shelf" aria-label="精选工具横向列表">
           <a class="showcase-card wide" href="https://openclaw.ai/" target="_blank" rel="noreferrer">
             <div class="card-copy">
-              <span>本周主推</span>
+              <span>任务分配</span>
               <h2>让主 Agent 少花钱，多干活。</h2>
               <p>OpenClaw + MiniMax 做日常任务，Codex 留给复杂任务。</p>
             </div>
@@ -61,9 +62,9 @@
 
           <a class="showcase-card" href="https://hermes-agent.ai/" target="_blank" rel="noreferrer">
             <div class="card-copy">
-              <span>自动化入口</span>
+              <span>消息自动化</span>
               <h2>Hermes 把消息变成工作流。</h2>
-              <p>消息、技能、日志、Fallback，串成一条线。</p>
+              <p>从消息触发任务，执行技能，再用日志核对结果。</p>
             </div>
             <div class="asset-stage hermes-stage" aria-hidden="true">
               <img class="hermes-banner" src="./assets/hermes-banner.png" alt="" />
@@ -73,9 +74,9 @@
 
           <a class="showcase-card" href="https://openai.com/" target="_blank" rel="noreferrer">
             <div class="card-copy">
-              <span>强模型兜底</span>
-              <h2>Codex 只处理值得它处理的事。</h2>
-              <p>复杂代码、审查、关键推理，不浪费在低价值任务。</p>
+              <span>编程工具</span>
+              <h2>用 Codex 审查代码改动。</h2>
+              <p>先定位问题，再检查修复是否引入新的错误。</p>
             </div>
             <div class="asset-stage openai-stage" aria-hidden="true">
               <img class="openai-wordmark" src="./assets/openai-logo.svg" alt="" />
@@ -104,11 +105,11 @@
           </a>
           <a class="hot-card" href="#library">
             <span>官网直达</span>
-            <strong>工具库卡片已改成点击即跳官网，减少“看详情再跳转”的多余路径。</strong>
+            <strong>按用途或关键词筛选，点选工具就能打开对应官网。</strong>
           </a>
           <a class="hot-card" href="#library">
-            <span>生图补全</span>
-            <strong>新增 Midjourney、Ideogram、Leonardo、Krea、Firefly、Canva、Freepik 等生图入口。</strong>
+            <span>生图与设计</span>
+            <strong>查看 Midjourney、Ideogram、Leonardo、Krea、Firefly、Canva、Freepik 等生图入口。</strong>
           </a>
           <a class="hot-card" href="#playbooks">
             <span>实战教程</span>
@@ -182,7 +183,7 @@
       <section class="store-section compare-section" id="compare">
         <div class="store-heading small">
           <h2><span>模型成本雷达。</span> 先看额度、价格和上下文。</h2>
-          <p>当前为 2026-05-07 快照。模型价格变化很快，点击来源或官网前请再次核对。</p>
+          <p>下表是 2026 年 5 月 7 日的价格快照。点击任意一行到官方页面核对当前费率。</p>
         </div>
 
         <div class="compare-table" role="table" aria-label="热门大模型价格、免费额度和上下文对比">
@@ -255,7 +256,7 @@
       <section class="store-section library-section" id="library">
         <div class="store-heading small">
           <h2><span>工具库。</span> 按成本、用途和可用性筛选。</h2>
-          <p>每张卡片点击直接访问官网；免费额度、适用场景、亲测状态和商业关系保留在工具数据里，后续可接详情页和后台。</p>
+          <p>按标签筛选，也可以搜索名称或用途。点卡片访问官网，最新额度和地区限制请以官方说明为准。</p>
         </div>
 
         <div class="filter-bar" aria-label="工具筛选">
@@ -276,61 +277,61 @@
 
       <section class="store-section trust-section" id="details">
         <div class="store-heading small">
-          <h2><span>收录标准。</span> 少一点重复，多一点可信。</h2>
-          <p>首页不再重复堆工具信息，把可信度规则提前说清楚；具体工具的来源和价格快照放到详情页承载。</p>
+          <h2><span>如何判断一个工具是否适合你？</span></h2>
+          <p>看价格、试任务、查来源。三步缩小选择范围。</p>
         </div>
         <div class="principle-grid">
           <article class="principle-card">
             <span>来源</span>
             <h3>优先使用官网、文档和公开价格页。</h3>
-            <p>对容易变化的价格、免费额度和上下文长度保留更新时间，避免把旧信息包装成最新结论。</p>
+            <p>对照上方价格快照和官网，确认计费单位、免费额度及适用模型。</p>
           </article>
           <article class="principle-card">
             <span>体验</span>
-            <h3>区分“推荐原因”和“亲测状态”。</h3>
-            <p>工具能不能本地跑、国内是否稳定、是否适合 Agent 工作流，都单独标注，不混在营销文案里。</p>
+            <h3>先用一个小任务做比较。</h3>
+            <p>用同一份样例试两种工具，比较完成时间、结果质量和实际花费。</p>
           </article>
           <article class="principle-card">
             <span>商业</span>
-            <h3>推广关系和广告位置明确披露。</h3>
-            <p>未来接联盟分成或 AdSense 时，把广告、赞助、自然推荐分清楚，减少用户的不信任感。</p>
+            <h3>了解推荐背后的商业关系。</h3>
+            <p>这里的工具入口用于查阅产品资料。详情见<a class="legal-back" href="./disclosure.html">推广披露</a>。</p>
           </article>
         </div>
       </section>
 
       <section class="store-section content-section" id="content">
         <div class="store-heading small">
-          <h2><span>内容栏目。</span> 用原创内容吃搜索流量。</h2>
+          <h2><span>选择指南。</span> 从要做的事出发。</h2>
         </div>
 
         <div class="content-grid">
-          <a class="content-card" href="#newsletter">
-            <span>每周栏目</span>
-            <h3>本周免费额度变化</h3>
-            <p>记录哪些工具收紧额度、哪些新增免费试用、哪些适合替代。</p>
+          <a class="content-card" href="#library">
+            <span>工具库</span>
+            <h3>先找能免费试用的工具</h3>
+            <p>选「有免费额度」，再用关键词缩小范围。</p>
           </a>
-          <a class="content-card" href="./articles/model-price-compare.html">
-            <span>SEO 专题</span>
-            <h3>AI 编程工具价格对比</h3>
-            <p>把模型价格、上下文、适用场景和 OpenClaw 路由建议放在一起。</p>
+          <a class="content-card" href="#compare">
+            <span>模型对比</span>
+            <h3>预估 API 的使用成本</h3>
+            <p>先看价格快照，再到厂商官网核对当前单价。</p>
           </a>
-          <a class="content-card" href="./articles/openclaw-hermes-codex-routing.html">
-            <span>实战教程</span>
-            <h3>OpenClaw / Hermes 省钱工作流</h3>
-            <p>用可复制命令、检查清单和真实排障案例形成长期资产。</p>
+          <a class="content-card" href="#playbooks">
+            <span>日常自动化</span>
+            <h3>如何搭配 OpenClaw 和 Hermes？</h3>
+            <p>查看模型分配示例和消息入口的检查步骤。</p>
           </a>
-          <a class="content-card" href="./articles/image-ai-free-quota.html">
-            <span>创作者流量</span>
-            <h3>生图工具真实出图对比</h3>
-            <p>对比免费额度、水印、排队、商用授权和实际成片质量。</p>
+          <a class="content-card" href="https://funning0423.github.io/playwright-agent-training/">
+            <span>交互教程</span>
+            <h3>把一次浏览器操作做成 Skill</h3>
+            <p>从录制、脚本整理到复用，跟着示例走完七个步骤。</p>
           </a>
         </div>
       </section>
 
       <section class="store-section" id="playbooks">
         <div class="store-heading small">
-          <h2><span>实战工作流。</span> 比导航站更有用。</h2>
-          <p>默认收起，点击标题展开。每个工作流都按“什么时候用、怎么配、怎么验证”的结构写，后续可直接拆成 SEO 教程页。</p>
+          <h2><span>工作流示例。</span> 让工具配合起来。</h2>
+          <p>展开查看适用场景和检查步骤。命令示例可能修改本机配置，运行前请先核对工具版本、模型名称和当前设置。</p>
         </div>
 
         <div class="workflow-list" aria-label="可展开实战工作流">
@@ -430,55 +431,37 @@ complex_code_model = "Codex / GPT"
 
       <section class="store-section" id="builds">
         <div class="store-heading small">
-          <h2><span>我的软件。</span> 自然出现在工具流里。</h2>
+          <h2><span>我的作品。</span> 在 Mac 上试试。</h2>
         </div>
 
         <div class="grid-cards build-grid">
-          <a class="mini-card build-card" href="#newsletter">
-            <span class="mini-badge">macOS</span>
-            <h3>OpenMenubar</h3>
-            <p>把网页和 AI 工具收进菜单栏。</p>
-            <strong>了解更新</strong>
+          <a class="mini-card build-card" href="https://openmenubar.funnyai.ggff.net/">
+            <span class="mini-badge">网页浏览</span>
+            <h3>OpenMenuBar</h3>
+            <p>把常用网页放进菜单栏，随时打开查资料。</p>
+            <strong>访问官网</strong>
           </a>
-          <a class="mini-card build-card dark" href="#newsletter">
-            <span class="mini-badge">Developer</span>
-            <h3>Codex Switcher</h3>
-            <p>账号、代理、技能和状态管理。</p>
-            <strong>了解更新</strong>
+          <a class="mini-card build-card dark" href="https://funnyai.ggff.net/#memory">
+            <span class="mini-badge">性能管理</span>
+            <h3>内存守护</h3>
+            <p>展开进程树，看清哪个应用在占用内存。</p>
+            <strong>看演示</strong>
           </a>
-          <a class="mini-card build-card blue" href="#newsletter">
-            <span class="mini-badge">Template</span>
-            <h3>Agent Workflow Kit</h3>
-            <p>把配置模板和排障经验产品化。</p>
-            <strong>了解更新</strong>
+          <a class="mini-card build-card blue" href="https://funnyai.ggff.net/#focus">
+            <span class="mini-badge">声音管理</span>
+            <h3>音频焦点</h3>
+            <p>开麦时暂停媒体播放，结束后再继续。</p>
+            <strong>看演示</strong>
           </a>
         </div>
       </section>
 
-      <section class="newsletter-panel" id="newsletter">
-        <h2>每周一封，省掉一次踩坑。</h2>
-        <p>工具额度变化、Agent 配置、值得试的软件和你的产品更新。</p>
-        <form>
-          <label for="email">邮箱</label>
-          <input id="email" name="email" type="email" placeholder="you@example.com" />
-          <button type="submit">订阅</button>
-        </form>
-      </section>
-
-      <section class="monetize-section" id="monetize">
-        <div class="monetize-card">
-          <span>收益路径</span>
-          <h2>先做可信内容，再放广告。</h2>
-          <p>优先接 Affiliate、赞助位和你的软件转化；AdSense 作为流量稳定后的补充收入。</p>
-          <div class="monetize-actions">
-            <a href="./disclosure.html">推广披露</a>
-            <a href="./contact.html">提交工具 / 赞助合作</a>
-          </div>
-        </div>
-        <div class="ad-preview" aria-label="广告位预览">
-          <span>AdSense Slot</span>
-          <strong>模型对比表下方广告位</strong>
-          <p>正式上线后放 Google Auto ads 或手动 display ad。当前只是占位，不加载广告脚本。</p>
+      <section class="feedback-panel" id="newsletter" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">找到想用的工具了？</h2>
+        <p>欢迎到 GitHub 给项目点一颗 Star，或分享新的工具和价格变动。</p>
+        <div class="feedback-links" id="monetize">
+          <a href="https://github.com/Funning0423/ai-tools-radar-prototype">在 GitHub 查看项目 ↗</a>
+          <a href="./contact.html">推荐工具或纠错</a>
         </div>
       </section>
     </main>

@@ -54,7 +54,7 @@
     "source": "OpenAI 官方站与公开 SVG",
     "updated": "2026-05-07",
     "tested": "部分工作流已实测",
-    "commercial": "可接 affiliate/赞助披露"
+    "commercial": "未标注，详见推广披露"
   },
   {
     "id": "figma",
@@ -73,7 +73,7 @@
     "source": "Figma 官方站与公开图标",
     "updated": "2026-05-07",
     "tested": "待系统实测",
-    "commercial": "可接 affiliate/赞助披露"
+    "commercial": "未标注，详见推广披露"
   },
   {
     "id": "github",
@@ -110,7 +110,7 @@
     "source": "Vercel / Cloudflare 官方价格页",
     "updated": "2026-05-07",
     "tested": "待部署验证",
-    "commercial": "可接 affiliate/赞助披露"
+    "commercial": "未标注，详见推广披露"
   },
   {
     "id": "deepseek",

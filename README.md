@@ -1,18 +1,20 @@
-# AI Tools Radar
+# AI 工具省钱雷达
 
-Static website for curating AI tools, model links, workflows, and product updates.
+想试一款能在本地用的编程助手，或者找一个有免费额度的生图工具？在[工具库](https://funning0423.github.io/ai-tools-radar-prototype/#library)里按任务筛选，再用关键词缩小范围。点击工具卡片即可前往官网。
 
-## Local preview
+[对比模型成本](https://funning0423.github.io/ai-tools-radar-prototype/#compare) · [查看工作流示例](https://funning0423.github.io/ai-tools-radar-prototype/#playbooks) · [推荐工具或反馈变化](https://github.com/Funning0423/ai-tools-radar-prototype/issues)
+
+工具资料和价格来自人工整理的静态快照。额度、计价单位和地区可用性可能变化，使用前请看表格中的官方链接。反馈时请附上来源和查看日期，勿提交私人信息。
+
+## 在本机预览
+
+项目只用 HTML、CSS 和 JavaScript。在仓库根目录启动本地服务器，让浏览器能加载 [工具数据](data/tools.json)。
 
 ```bash
-python3 -m http.server 4173
+python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:4173/`.
-
-## Deployment
-
-This site is deployed with GitHub Pages through the workflow in `.github/workflows/deploy-pages.yml`.
+访问 <http://127.0.0.1:4173/>，试试筛选「代码 Agent」并搜索 OpenClaw。按 Ctrl+C 停止服务器。合并到 main 的改动由 [GitHub Pages 工作流](.github/workflows/deploy-pages.yml)发布。
 
 ---
 
